@@ -163,7 +163,7 @@ AQI gauge effect that extends this strip.
 
 | name | default | purpose |
 |------|---------|---------|
-| `led_count` | `"10"` | Number of LEDs in the strip |
+| `led_count_strip` | `"10"` | Number of LEDs in the strip |
 
 Pins (`pin_a0`, `pin_d3`) are exported by the board package — override them at the board level,
 not here. Do not nest `${pin_a0}` inside another substitution value.
@@ -231,7 +231,8 @@ The Grove connector is **NOT available for I2C** here. Use the I2C variant
 
 | name | default | purpose |
 |------|---------|---------|
-| `led_count` | `"10"` | Number of LEDs per strip (applies to both `aqi_strip` and `grove_strip`) |
+| `led_count_strip` | `"10"` | Number of LEDs in the terminal-block strip (`aqi_strip`) |
+| `led_count_grove` | `"10"` | Number of LEDs in the Grove-connector strip (`grove_strip`) |
 
 Pins (`pin_a0`, `pin_d3`, `pin_d5`) are exported by the board package — override them at the
 board level. Do not nest `${pin_*}` inside another substitution value.
